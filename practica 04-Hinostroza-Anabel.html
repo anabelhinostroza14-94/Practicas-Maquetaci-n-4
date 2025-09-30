@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 04- Formulario dde Registros</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            text-align: center;
+        }
+        form {
+            background: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        fieldset {
+            border: none;
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button[type="submit"] {
+            background-color: #28a745;
+            color: white;
+        }
+        button[type="reset"] {
+            background-color: #dc3545;
+            color: white;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Formulario de Contacto</h1>
+    <form action="#" method="POST" novalidate>
+        <fieldset> 
+            <label for="nombre">Nombre Completo</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Obligatorio" required>
+
+            <label for="nombre">Apellidos Completos</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Obligatorio" required>
+
+            <label for="correo">Correo Electrónico</label>
+            <input id="correo" name="correo" type="email" placeholder="tucorreo@gmail.com" required>
+
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" name="telefono" type="tel" placeholder="000-000-000" required>
+
+        </fieldset>
+        <label for="comentarios">Mensaje</label>
+        <textarea id="comentarios" name="comentarios" rows="1" placeholder="¿Algo que desees comentar?"></textarea>
+        <label>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+    </form>
+
+
+</body>
+</html>
